@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+out/
+output.json
+output.csv
+.DS_Store
